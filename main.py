@@ -23,6 +23,7 @@ Strategy
    cube root, verified exactly), so prime powers never reach rho.
 
 Everything is deterministic: fixed polynomial, fixed start, fixed order.
+The integer 1 has no prime factors, so it produces an empty output line.
 Input:  /input/<id>.in   (line 1 is N, then N integers)
 Output: /output/<id>.out (one line of prime factors per integer)
 With no /input directory it falls back to stdin/stdout for local checks.
